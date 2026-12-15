@@ -1,0 +1,6 @@
+veri/
+__pycache__/
+*.log
+cikti/*.pkl
+kod/07_sayfa.py
+kod/09_gelen.py

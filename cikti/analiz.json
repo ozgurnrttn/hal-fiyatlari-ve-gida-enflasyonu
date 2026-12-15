@@ -1,0 +1,2219 @@
+{
+ "kapsam": {
+  "urun": 86,
+  "gun": 1832,
+  "satir": 123666,
+  "ay": 72,
+  "ilk_ay": "2020-01",
+  "son_ay": "2025-12",
+  "tur": {
+   "SEBZE": 53,
+   "MEYVE": 29,
+   "İTHAL": 4
+  },
+  "eslesen_urun_medyan": 66.0,
+  "eslesen_urun_min": 61
+ },
+ "endeks": {
+  "ay": [
+   "2021-01",
+   "2021-02",
+   "2021-03",
+   "2021-04",
+   "2021-05",
+   "2021-06",
+   "2021-07",
+   "2021-08",
+   "2021-09",
+   "2021-10",
+   "2021-11",
+   "2021-12",
+   "2022-01",
+   "2022-02",
+   "2022-03",
+   "2022-04",
+   "2022-05",
+   "2022-06",
+   "2022-07",
+   "2022-08",
+   "2022-09",
+   "2022-10",
+   "2022-11",
+   "2022-12",
+   "2023-01",
+   "2023-02",
+   "2023-03",
+   "2023-04",
+   "2023-05",
+   "2023-06",
+   "2023-07",
+   "2023-08",
+   "2023-09",
+   "2023-10",
+   "2023-11",
+   "2023-12",
+   "2024-01",
+   "2024-02",
+   "2024-03",
+   "2024-04",
+   "2024-05",
+   "2024-06",
+   "2024-07",
+   "2024-08",
+   "2024-09",
+   "2024-10",
+   "2024-11",
+   "2024-12",
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12"
+  ],
+  "hal_yoy": [
+   14.48,
+   8.48,
+   11.75,
+   11.52,
+   5.43,
+   10.63,
+   24.12,
+   44.97,
+   40.38,
+   34.37,
+   23.22,
+   33.93,
+   75.55,
+   127.5,
+   144.95,
+   155.28,
+   150.17,
+   144.22,
+   156.5,
+   120.91,
+   128.6,
+   145.54,
+   173.37,
+   134.73,
+   100.98,
+   62.66,
+   55.36,
+   36.62,
+   57.69,
+   85.96,
+   118.42,
+   155.18,
+   137.95,
+   91.36,
+   76.61,
+   75.58,
+   81.91,
+   113.35,
+   94.1,
+   74.64,
+   58.07,
+   48.35,
+   51.39,
+   25.83,
+   17.54,
+   37.76,
+   80.87,
+   82.96,
+   71.0,
+   25.79,
+   47.19,
+   65.9,
+   68.8,
+   58.66,
+   21.5,
+   18.62,
+   42.77,
+   40.58,
+   10.6,
+   0.57
+  ],
+  "tufe_yoy": [
+   14.95,
+   15.59,
+   16.17,
+   17.13,
+   16.59,
+   17.52,
+   18.95,
+   19.25,
+   19.58,
+   19.89,
+   21.3,
+   36.08,
+   48.68,
+   54.43,
+   61.12,
+   69.95,
+   73.47,
+   78.59,
+   79.59,
+   80.19,
+   83.45,
+   85.51,
+   84.38,
+   64.25,
+   57.67,
+   55.18,
+   50.51,
+   43.69,
+   39.59,
+   38.22,
+   47.83,
+   58.95,
+   61.53,
+   61.35,
+   61.98,
+   64.78,
+   64.86,
+   67.07,
+   68.49,
+   69.79,
+   75.44,
+   71.59,
+   61.78,
+   51.96,
+   49.38,
+   48.58,
+   47.09,
+   44.37,
+   42.11,
+   39.04,
+   38.1,
+   37.86,
+   35.4,
+   35.04,
+   33.51,
+   32.95,
+   33.29,
+   32.86,
+   31.08,
+   30.9
+  ]
+ },
+ "seviye": {
+  "hal": {
+   "2020": 100.0,
+   "2021": 121.16,
+   "2022": 287.24,
+   "2023": 532.88,
+   "2024": 858.29,
+   "2025": 1184.89
+  },
+  "tufe": {
+   "2020": 100.0,
+   "2021": 119.59,
+   "2022": 206.04,
+   "2023": 317.02,
+   "2024": 502.48,
+   "2025": 677.73
+  }
+ },
+ "yillik": [
+  {
+   "yil": 2021,
+   "hal_deg": 21.16,
+   "tufe_deg": 19.59,
+   "cift": 775
+  },
+  {
+   "yil": 2022,
+   "hal_deg": 137.08,
+   "tufe_deg": 72.29,
+   "cift": 770
+  },
+  {
+   "yil": 2023,
+   "hal_deg": 85.52,
+   "tufe_deg": 53.86,
+   "cift": 795
+  },
+  {
+   "yil": 2024,
+   "hal_deg": 61.07,
+   "tufe_deg": 58.5,
+   "cift": 825
+  },
+  {
+   "yil": 2025,
+   "hal_deg": 38.05,
+   "tufe_deg": 34.88,
+   "cift": 799
+  }
+ ],
+ "toplam": {
+  "hal": 11.8489,
+  "tufe": 6.7773
+ },
+ "reel": {
+  "n": 83,
+  "medyan": 0.719087902886244,
+  "artan": 82,
+  "en_cok_artan": [
+   {
+    "ad": "Erik can",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 4.0305,
+    "nominal": 32.9532,
+    "ay": 3
+   },
+   {
+    "ad": "Deniz börülcesi",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 2.864,
+    "nominal": 25.1408,
+    "ay": 12
+   },
+   {
+    "ad": "Greyfurt",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 2.1274,
+    "nominal": 20.1575,
+    "ay": 12
+   },
+   {
+    "ad": "Erik anjelika",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.9709,
+    "nominal": 19.5791,
+    "ay": 6
+   },
+   {
+    "ad": "Malta eriği",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.7273,
+    "nominal": 17.294,
+    "ay": 3
+   },
+   {
+    "ad": "Acur",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.6931,
+    "nominal": 17.7669,
+    "ay": 5
+   },
+   {
+    "ad": "Nektarin beyaz",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.6097,
+    "nominal": 16.9381,
+    "ay": 4
+   },
+   {
+    "ad": "Şeftali",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.5123,
+    "nominal": 16.2845,
+    "ay": 6
+   },
+   {
+    "ad": "Kabak bal",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.5034,
+    "nominal": 15.6923,
+    "ay": 8
+   },
+   {
+    "ad": "Yerelması",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.458,
+    "nominal": 15.1469,
+    "ay": 6
+   }
+  ],
+  "en_cok_dusen": [
+   {
+    "ad": "Sarımsak kuru",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": -0.0727,
+    "nominal": 5.2737,
+    "ay": 12
+   },
+   {
+    "ad": "Karpuz",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.1172,
+    "nominal": 6.6143,
+    "ay": 8
+   },
+   {
+    "ad": "Domates tarla",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.131,
+    "nominal": 6.8765,
+    "ay": 4
+   },
+   {
+    "ad": "Domates salçalık (rio)",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.1635,
+    "nominal": 7.1033,
+    "ay": 4
+   },
+   {
+    "ad": "Domates pembe",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.1815,
+    "nominal": 6.9931,
+    "ay": 12
+   },
+   {
+    "ad": "Biber dolma",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.2068,
+    "nominal": 7.1645,
+    "ay": 12
+   },
+   {
+    "ad": "Soğan taze",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.2809,
+    "nominal": 7.6654,
+    "ay": 12
+   },
+   {
+    "ad": "Biber kıl acı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.2855,
+    "nominal": 7.697,
+    "ay": 12
+   },
+   {
+    "ad": "Brokoli",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.3036,
+    "nominal": 7.798,
+    "ay": 9
+   },
+   {
+    "ad": "Muz ithal",
+    "birim": "KG",
+    "tur": "İTHAL",
+    "reel": 0.309,
+    "nominal": 7.8558,
+    "ay": 12
+   }
+  ],
+  "tum": [
+   {
+    "ad": "Sarımsak kuru",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": -0.0727,
+    "nominal": 5.2737,
+    "ay": 12
+   },
+   {
+    "ad": "Karpuz",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.1172,
+    "nominal": 6.6143,
+    "ay": 8
+   },
+   {
+    "ad": "Domates tarla",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.131,
+    "nominal": 6.8765,
+    "ay": 4
+   },
+   {
+    "ad": "Domates salçalık (rio)",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.1635,
+    "nominal": 7.1033,
+    "ay": 4
+   },
+   {
+    "ad": "Domates pembe",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.1815,
+    "nominal": 6.9931,
+    "ay": 12
+   },
+   {
+    "ad": "Biber dolma",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.2068,
+    "nominal": 7.1645,
+    "ay": 12
+   },
+   {
+    "ad": "Soğan taze",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.2809,
+    "nominal": 7.6654,
+    "ay": 12
+   },
+   {
+    "ad": "Biber kıl acı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.2855,
+    "nominal": 7.697,
+    "ay": 12
+   },
+   {
+    "ad": "Brokoli",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.3036,
+    "nominal": 7.798,
+    "ay": 9
+   },
+   {
+    "ad": "Muz ithal",
+    "birim": "KG",
+    "tur": "İTHAL",
+    "reel": 0.309,
+    "nominal": 7.8558,
+    "ay": 12
+   },
+   {
+    "ad": "Domates çeri",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.334,
+    "nominal": 8.0248,
+    "ay": 12
+   },
+   {
+    "ad": "Elma Amasya",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.3506,
+    "nominal": 7.9203,
+    "ay": 7
+   },
+   {
+    "ad": "Avokado",
+    "birim": "ADET",
+    "tur": "İTHAL",
+    "reel": 0.3524,
+    "nominal": 8.1491,
+    "ay": 12
+   },
+   {
+    "ad": "Nane",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "reel": 0.3626,
+    "nominal": 8.2182,
+    "ay": 12
+   },
+   {
+    "ad": "Domates beef",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.3671,
+    "nominal": 8.3148,
+    "ay": 8
+   },
+   {
+    "ad": "Muz yerli",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.4193,
+    "nominal": 8.602,
+    "ay": 12
+   },
+   {
+    "ad": "Biber kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.4254,
+    "nominal": 8.643,
+    "ay": 12
+   },
+   {
+    "ad": "Elma arjantin",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.4483,
+    "nominal": 8.3174,
+    "ay": 3
+   },
+   {
+    "ad": "Lahana Brüksel",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.453,
+    "nominal": 8.5013,
+    "ay": 5
+   },
+   {
+    "ad": "Bakla",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.4709,
+    "nominal": 8.6183,
+    "ay": 5
+   },
+   {
+    "ad": "Salatalık silor",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.4732,
+    "nominal": 8.9669,
+    "ay": 12
+   },
+   {
+    "ad": "Patlıcan topan",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.4772,
+    "nominal": 8.9939,
+    "ay": 12
+   },
+   {
+    "ad": "Ananas",
+    "birim": "ADET",
+    "tur": "İTHAL",
+    "reel": 0.4787,
+    "nominal": 9.0041,
+    "ay": 12
+   },
+   {
+    "ad": "Enginar",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 0.4907,
+    "nominal": 8.8709,
+    "ay": 5
+   },
+   {
+    "ad": "Kabak taze",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.519,
+    "nominal": 9.2766,
+    "ay": 12
+   },
+   {
+    "ad": "Domates salkım",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.5241,
+    "nominal": 9.1213,
+    "ay": 8
+   },
+   {
+    "ad": "Portakal Washington",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.5372,
+    "nominal": 9.0518,
+    "ay": 5
+   },
+   {
+    "ad": "Patlıcan uzun",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.5644,
+    "nominal": 9.5837,
+    "ay": 12
+   },
+   {
+    "ad": "Biber sivri",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.5945,
+    "nominal": 9.787,
+    "ay": 12
+   },
+   {
+    "ad": "Armut Santa Maria",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.5962,
+    "nominal": 9.7985,
+    "ay": 12
+   },
+   {
+    "ad": "Pancar",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.6399,
+    "nominal": 10.0945,
+    "ay": 12
+   },
+   {
+    "ad": "Patates çalma",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.6555,
+    "nominal": 10.2801,
+    "ay": 8
+   },
+   {
+    "ad": "Ayva",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.6582,
+    "nominal": 10.1314,
+    "ay": 9
+   },
+   {
+    "ad": "Pazı",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 0.6704,
+    "nominal": 10.3007,
+    "ay": 12
+   },
+   {
+    "ad": "Tere",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "reel": 0.6794,
+    "nominal": 10.1241,
+    "ay": 7
+   },
+   {
+    "ad": "Fasulye ayşe",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.6891,
+    "nominal": 10.5721,
+    "ay": 8
+   },
+   {
+    "ad": "Soğan kuru",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.6916,
+    "nominal": 10.4439,
+    "ay": 12
+   },
+   {
+    "ad": "Maydanoz",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "reel": 0.7012,
+    "nominal": 10.5089,
+    "ay": 12
+   },
+   {
+    "ad": "Roka",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "reel": 0.7012,
+    "nominal": 10.5089,
+    "ay": 12
+   },
+   {
+    "ad": "Limon yeni (Mayer)",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.7051,
+    "nominal": 10.592,
+    "ay": 6
+   },
+   {
+    "ad": "Fasulye çalı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.7177,
+    "nominal": 10.6208,
+    "ay": 12
+   },
+   {
+    "ad": "Armut Deveci",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.7191,
+    "nominal": 10.5975,
+    "ay": 10
+   },
+   {
+    "ad": "Dereotu",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "reel": 0.7223,
+    "nominal": 10.652,
+    "ay": 12
+   },
+   {
+    "ad": "Karnabahar",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.73,
+    "nominal": 10.676,
+    "ay": 9
+   },
+   {
+    "ad": "Marul",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 0.7473,
+    "nominal": 10.8209,
+    "ay": 12
+   },
+   {
+    "ad": "Ispanak",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.7502,
+    "nominal": 10.8404,
+    "ay": 12
+   },
+   {
+    "ad": "Elma Starking",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.7517,
+    "nominal": 10.851,
+    "ay": 12
+   },
+   {
+    "ad": "Marul lolorosso",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 0.7549,
+    "nominal": 10.8723,
+    "ay": 12
+   },
+   {
+    "ad": "Marul aysberg",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 0.7869,
+    "nominal": 11.0889,
+    "ay": 12
+   },
+   {
+    "ad": "Elma Golden",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.7882,
+    "nominal": 11.0973,
+    "ay": 12
+   },
+   {
+    "ad": "Börülce",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.8027,
+    "nominal": 11.4872,
+    "ay": 6
+   },
+   {
+    "ad": "Kestane",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.8112,
+    "nominal": 11.0336,
+    "ay": 5
+   },
+   {
+    "ad": "Soğan kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.812,
+    "nominal": 11.2587,
+    "ay": 12
+   },
+   {
+    "ad": "Bezelye",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.8169,
+    "nominal": 11.238,
+    "ay": 4
+   },
+   {
+    "ad": "Limon Lamas",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.8171,
+    "nominal": 11.3842,
+    "ay": 8
+   },
+   {
+    "ad": "Hindistan cevizi",
+    "birim": "ADET",
+    "tur": "İTHAL",
+    "reel": 0.9332,
+    "nominal": 12.0783,
+    "ay": 12
+   },
+   {
+    "ad": "Mandalina",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.9634,
+    "nominal": 12.2785,
+    "ay": 7
+   },
+   {
+    "ad": "Havuç",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 0.974,
+    "nominal": 12.3543,
+    "ay": 12
+   },
+   {
+    "ad": "Cennet elması",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.9798,
+    "nominal": 12.5197,
+    "ay": 4
+   },
+   {
+    "ad": "Mısır",
+    "birim": "ADET",
+    "tur": "MEYVE",
+    "reel": 0.998,
+    "nominal": 12.84,
+    "ay": 6
+   },
+   {
+    "ad": "Üzüm siyah",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 0.9986,
+    "nominal": 12.8533,
+    "ay": 7
+   },
+   {
+    "ad": "Mantar",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.0076,
+    "nominal": 12.5817,
+    "ay": 12
+   },
+   {
+    "ad": "Bamya",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.0405,
+    "nominal": 13.1104,
+    "ay": 5
+   },
+   {
+    "ad": "Nektarin kırmızı",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.1029,
+    "nominal": 13.4679,
+    "ay": 6
+   },
+   {
+    "ad": "Turp kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.1077,
+    "nominal": 13.259,
+    "ay": 12
+   },
+   {
+    "ad": "Pırasa",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.1373,
+    "nominal": 13.419,
+    "ay": 10
+   },
+   {
+    "ad": "Marul kıvırcık",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 1.1416,
+    "nominal": 13.4884,
+    "ay": 12
+   },
+   {
+    "ad": "Kereviz",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.2176,
+    "nominal": 13.9665,
+    "ay": 9
+   },
+   {
+    "ad": "Lahana beyaz",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.2291,
+    "nominal": 14.0803,
+    "ay": 12
+   },
+   {
+    "ad": "Nar",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.2819,
+    "nominal": 14.318,
+    "ay": 9
+   },
+   {
+    "ad": "Lahana kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.3212,
+    "nominal": 14.7034,
+    "ay": 12
+   },
+   {
+    "ad": "Çilek",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.3264,
+    "nominal": 14.7384,
+    "ay": 12
+   },
+   {
+    "ad": "Badem-cagla",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.3753,
+    "nominal": 14.7998,
+    "ay": 3
+   },
+   {
+    "ad": "Yerelması",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.458,
+    "nominal": 15.1469,
+    "ay": 6
+   },
+   {
+    "ad": "Kabak bal",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.5034,
+    "nominal": 15.6923,
+    "ay": 8
+   },
+   {
+    "ad": "Şeftali",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.5123,
+    "nominal": 16.2845,
+    "ay": 6
+   },
+   {
+    "ad": "Nektarin beyaz",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.6097,
+    "nominal": 16.9381,
+    "ay": 4
+   },
+   {
+    "ad": "Acur",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "reel": 1.6931,
+    "nominal": 17.7669,
+    "ay": 5
+   },
+   {
+    "ad": "Malta eriği",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.7273,
+    "nominal": 17.294,
+    "ay": 3
+   },
+   {
+    "ad": "Erik anjelika",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 1.9709,
+    "nominal": 19.5791,
+    "ay": 6
+   },
+   {
+    "ad": "Greyfurt",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 2.1274,
+    "nominal": 20.1575,
+    "ay": 12
+   },
+   {
+    "ad": "Deniz börülcesi",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "reel": 2.864,
+    "nominal": 25.1408,
+    "ay": 12
+   },
+   {
+    "ad": "Erik can",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "reel": 4.0305,
+    "nominal": 32.9532,
+    "ay": 3
+   }
+  ]
+ },
+ "mevsim": {
+  "n": 44,
+  "urun": [
+   {
+    "ad": "Biber sivri",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 5,
+    "pahali_ay": 3,
+    "genlik": 2.6332,
+    "aylar": [
+     1.1514,
+     1.4004,
+     1.6918,
+     1.2563,
+     0.6425,
+     0.7318,
+     0.9226,
+     0.8247,
+     0.8697,
+     0.9774,
+     0.9859,
+     0.9733
+    ]
+   },
+   {
+    "ad": "Salatalık silor",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 7,
+    "pahali_ay": 2,
+    "genlik": 2.5102,
+    "aylar": [
+     1.3697,
+     1.8048,
+     1.5871,
+     1.0028,
+     0.7392,
+     0.7565,
+     0.719,
+     0.8749,
+     0.7676,
+     0.9051,
+     0.8975,
+     1.1588
+    ]
+   },
+   {
+    "ad": "Biber kıl acı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 8,
+    "pahali_ay": 3,
+    "genlik": 2.4076,
+    "aylar": [
+     1.1691,
+     1.4411,
+     1.8007,
+     1.2874,
+     0.7611,
+     0.8026,
+     0.779,
+     0.7479,
+     0.7699,
+     0.9001,
+     0.9484,
+     1.0948
+    ]
+   },
+   {
+    "ad": "Çilek",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "ucuz_ay": 6,
+    "pahali_ay": 12,
+    "genlik": 2.2903,
+    "aylar": [
+     1.177,
+     1.084,
+     0.9549,
+     0.8027,
+     0.7768,
+     0.7397,
+     0.9332,
+     0.945,
+     0.9801,
+     0.9848,
+     1.2341,
+     1.6941
+    ]
+   },
+   {
+    "ad": "Patlıcan topan",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 8,
+    "pahali_ay": 2,
+    "genlik": 2.2778,
+    "aylar": [
+     1.5127,
+     1.663,
+     1.5588,
+     0.9129,
+     0.7858,
+     0.7967,
+     0.7498,
+     0.7301,
+     0.8128,
+     0.8505,
+     0.9997,
+     1.1793
+    ]
+   },
+   {
+    "ad": "Patlıcan uzun",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 7,
+    "pahali_ay": 2,
+    "genlik": 2.2768,
+    "aylar": [
+     1.4782,
+     1.628,
+     1.5043,
+     0.961,
+     0.865,
+     0.7896,
+     0.7151,
+     0.7711,
+     0.8412,
+     0.8404,
+     0.9421,
+     1.1459
+    ]
+   },
+   {
+    "ad": "Greyfurt",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "ucuz_ay": 3,
+    "pahali_ay": 9,
+    "genlik": 2.275,
+    "aylar": [
+     0.7182,
+     0.7267,
+     0.7083,
+     0.7568,
+     0.8115,
+     0.9912,
+     1.4357,
+     1.5868,
+     1.6113,
+     1.3987,
+     1.1487,
+     0.8643
+    ]
+   },
+   {
+    "ad": "Fasulye çalı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 5,
+    "pahali_ay": 3,
+    "genlik": 2.2616,
+    "aylar": [
+     0.9896,
+     1.568,
+     1.7306,
+     1.0001,
+     0.7652,
+     0.8474,
+     1.0459,
+     1.0916,
+     0.9047,
+     0.8921,
+     0.8123,
+     0.9043
+    ]
+   },
+   {
+    "ad": "Biber dolma",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 6,
+    "pahali_ay": 3,
+    "genlik": 2.0349,
+    "aylar": [
+     1.1374,
+     1.3147,
+     1.5686,
+     1.3194,
+     0.781,
+     0.7709,
+     0.8366,
+     0.7735,
+     0.92,
+     1.0107,
+     0.9282,
+     0.9609
+    ]
+   },
+   {
+    "ad": "Ispanak",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 3,
+    "pahali_ay": 9,
+    "genlik": 1.7982,
+    "aylar": [
+     0.8932,
+     0.8944,
+     0.7693,
+     0.7699,
+     0.9642,
+     1.1026,
+     1.1368,
+     1.2984,
+     1.3835,
+     1.1813,
+     0.876,
+     0.9407
+    ]
+   },
+   {
+    "ad": "Biber kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 9,
+    "pahali_ay": 4,
+    "genlik": 1.7742,
+    "aylar": [
+     1.0235,
+     1.111,
+     1.201,
+     1.3937,
+     1.2413,
+     0.8534,
+     0.7935,
+     0.8603,
+     0.7855,
+     0.8732,
+     1.0304,
+     1.028
+    ]
+   },
+   {
+    "ad": "Lahana beyaz",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 4,
+    "pahali_ay": 8,
+    "genlik": 1.7729,
+    "aylar": [
+     0.9629,
+     0.979,
+     0.8358,
+     0.7304,
+     0.9545,
+     0.7935,
+     1.0103,
+     1.2949,
+     1.2149,
+     1.2245,
+     1.0569,
+     1.1155
+    ]
+   },
+   {
+    "ad": "Kabak taze",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 6,
+    "pahali_ay": 2,
+    "genlik": 1.7263,
+    "aylar": [
+     1.1413,
+     1.3929,
+     1.2402,
+     1.0405,
+     0.9648,
+     0.8069,
+     0.9074,
+     0.8495,
+     0.8204,
+     0.913,
+     0.9552,
+     1.1352
+    ]
+   },
+   {
+    "ad": "Pazı",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "ucuz_ay": 12,
+    "pahali_ay": 9,
+    "genlik": 1.7071,
+    "aylar": [
+     0.8879,
+     1.0175,
+     0.9672,
+     0.8688,
+     0.9294,
+     1.0489,
+     1.0308,
+     1.2082,
+     1.3864,
+     1.075,
+     0.8963,
+     0.8122
+    ]
+   },
+   {
+    "ad": "Marul aysberg",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "ucuz_ay": 5,
+    "pahali_ay": 9,
+    "genlik": 1.681,
+    "aylar": [
+     0.9342,
+     0.958,
+     0.9081,
+     0.9728,
+     0.8002,
+     0.8691,
+     0.9112,
+     1.2179,
+     1.3452,
+     1.2768,
+     1.1124,
+     0.8577
+    ]
+   },
+   {
+    "ad": "Domates pembe",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 9,
+    "pahali_ay": 4,
+    "genlik": 1.627,
+    "aylar": [
+     1.0297,
+     1.0904,
+     1.0953,
+     1.3448,
+     0.9762,
+     0.8451,
+     0.9799,
+     0.8842,
+     0.8265,
+     0.9388,
+     1.0127,
+     1.0766
+    ]
+   },
+   {
+    "ad": "Domates salkım",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 6,
+    "pahali_ay": 11,
+    "genlik": 1.626,
+    "aylar": [
+     1.1396,
+     1.1942,
+     1.0095,
+     1.0521,
+     0.8915,
+     0.749,
+     0.8841,
+     0.859,
+     0.9149,
+     1.174,
+     1.2179,
+     1.1098
+    ]
+   },
+   {
+    "ad": "Domates çeri",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 5,
+    "pahali_ay": 10,
+    "genlik": 1.6236,
+    "aylar": [
+     1.0352,
+     1.1024,
+     1.1076,
+     1.0079,
+     0.7466,
+     0.7521,
+     1.1815,
+     0.9203,
+     0.9639,
+     1.2121,
+     1.098,
+     1.002
+    ]
+   },
+   {
+    "ad": "Sarımsak kuru",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 6,
+    "pahali_ay": 4,
+    "genlik": 1.6188,
+    "aylar": [
+     1.0226,
+     1.0586,
+     1.1249,
+     1.3464,
+     1.2184,
+     0.8317,
+     0.8815,
+     0.9325,
+     0.8999,
+     0.8876,
+     0.9178,
+     0.9988
+    ]
+   },
+   {
+    "ad": "Havuç",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 1,
+    "pahali_ay": 6,
+    "genlik": 1.6077,
+    "aylar": [
+     0.8206,
+     0.9251,
+     0.921,
+     1.0587,
+     1.2626,
+     1.3192,
+     1.2062,
+     1.0352,
+     0.9909,
+     0.899,
+     0.8718,
+     0.8363
+    ]
+   },
+   {
+    "ad": "Pancar",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 5,
+    "pahali_ay": 9,
+    "genlik": 1.5947,
+    "aylar": [
+     0.8604,
+     0.893,
+     0.8418,
+     0.8609,
+     0.8231,
+     0.96,
+     1.1509,
+     1.1918,
+     1.3126,
+     1.3118,
+     0.9919,
+     0.9703
+    ]
+   },
+   {
+    "ad": "Marul",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "ucuz_ay": 5,
+    "pahali_ay": 9,
+    "genlik": 1.5452,
+    "aylar": [
+     0.9332,
+     1.0694,
+     1.0369,
+     0.9616,
+     0.8106,
+     0.9092,
+     0.9503,
+     1.0811,
+     1.2524,
+     1.1839,
+     1.0268,
+     0.8717
+    ]
+   },
+   {
+    "ad": "Muz yerli",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "ucuz_ay": 1,
+    "pahali_ay": 9,
+    "genlik": 1.5106,
+    "aylar": [
+     0.7908,
+     0.9462,
+     0.9566,
+     1.0565,
+     1.0942,
+     1.0338,
+     1.0972,
+     1.056,
+     1.1946,
+     1.1001,
+     0.9113,
+     0.8425
+    ]
+   },
+   {
+    "ad": "Soğan kuru",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 9,
+    "pahali_ay": 4,
+    "genlik": 1.5068,
+    "aylar": [
+     0.9779,
+     0.9572,
+     0.9441,
+     1.3615,
+     1.1212,
+     0.9481,
+     1.0162,
+     0.9764,
+     0.9036,
+     0.9557,
+     0.9279,
+     0.9832
+    ]
+   },
+   {
+    "ad": "Elma Starking",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "ucuz_ay": 1,
+    "pahali_ay": 8,
+    "genlik": 1.506,
+    "aylar": [
+     0.8633,
+     0.8879,
+     0.8761,
+     0.9052,
+     0.9803,
+     1.0482,
+     1.1659,
+     1.3001,
+     1.0661,
+     0.9638,
+     1.0049,
+     1.0228
+    ]
+   },
+   {
+    "ad": "Domates beef",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 8,
+    "pahali_ay": 4,
+    "genlik": 1.5058,
+    "aylar": [
+     1.0191,
+     1.0951,
+     1.0688,
+     1.1594,
+     1.0138,
+     0.856,
+     0.9478,
+     0.7699,
+     0.882,
+     1.0803,
+     1.0717,
+     1.1318
+    ]
+   },
+   {
+    "ad": "Elma Golden",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "ucuz_ay": 1,
+    "pahali_ay": 8,
+    "genlik": 1.503,
+    "aylar": [
+     0.8463,
+     0.9196,
+     0.9006,
+     0.8792,
+     1.0324,
+     1.0614,
+     1.2427,
+     1.272,
+     1.0524,
+     0.8935,
+     0.9883,
+     1.0081
+    ]
+   },
+   {
+    "ad": "Soğan taze",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 5,
+    "pahali_ay": 2,
+    "genlik": 1.4993,
+    "aylar": [
+     1.1751,
+     1.2147,
+     1.0895,
+     0.9921,
+     0.8102,
+     0.9582,
+     1.0084,
+     0.9419,
+     0.9131,
+     0.9663,
+     0.9561,
+     1.0419
+    ]
+   },
+   {
+    "ad": "Avokado",
+    "birim": "ADET",
+    "tur": "İTHAL",
+    "ucuz_ay": 12,
+    "pahali_ay": 4,
+    "genlik": 1.499,
+    "aylar": [
+     0.832,
+     0.8918,
+     1.1761,
+     1.2375,
+     1.1459,
+     1.0945,
+     1.0187,
+     1.0622,
+     0.9659,
+     0.9378,
+     0.9125,
+     0.8256
+    ]
+   },
+   {
+    "ad": "Soğan kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 12,
+    "pahali_ay": 4,
+    "genlik": 1.4909,
+    "aylar": [
+     0.8914,
+     0.9237,
+     1.0606,
+     1.3055,
+     1.218,
+     0.9325,
+     1.1188,
+     1.016,
+     0.978,
+     0.8877,
+     0.8936,
+     0.8757
+    ]
+   },
+   {
+    "ad": "Marul kıvırcık",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "ucuz_ay": 12,
+    "pahali_ay": 9,
+    "genlik": 1.4711,
+    "aylar": [
+     1.0011,
+     1.0951,
+     0.9731,
+     0.9867,
+     0.8479,
+     0.9127,
+     0.9403,
+     1.0843,
+     1.235,
+     1.1697,
+     0.9928,
+     0.8395
+    ]
+   },
+   {
+    "ad": "Armut Deveci",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "ucuz_ay": 1,
+    "pahali_ay": 8,
+    "genlik": 1.4292,
+    "aylar": [
+     0.8167,
+     0.887,
+     0.9199,
+     0.937,
+     0.997,
+     1.1586,
+     1.158,
+     1.1672,
+     1.1298,
+     1.0248,
+     0.9521,
+     0.9785
+    ]
+   },
+   {
+    "ad": "Turp kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 1,
+    "pahali_ay": 8,
+    "genlik": 1.4247,
+    "aylar": [
+     0.8392,
+     0.8749,
+     0.8856,
+     0.9899,
+     1.0238,
+     1.0553,
+     1.0843,
+     1.1957,
+     1.1368,
+     0.993,
+     1.0301,
+     0.9539
+    ]
+   },
+   {
+    "ad": "Lahana kırmızı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 6,
+    "pahali_ay": 8,
+    "genlik": 1.3937,
+    "aylar": [
+     1.0413,
+     0.9915,
+     0.8548,
+     0.853,
+     0.9263,
+     0.8394,
+     0.9683,
+     1.1699,
+     1.105,
+     1.0779,
+     1.1474,
+     1.1036
+    ]
+   },
+   {
+    "ad": "Armut Santa Maria",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "ucuz_ay": 1,
+    "pahali_ay": 6,
+    "genlik": 1.3709,
+    "aylar": [
+     0.8499,
+     0.8759,
+     0.958,
+     0.9587,
+     1.0373,
+     1.1651,
+     1.1585,
+     1.1041,
+     1.0367,
+     0.9857,
+     0.9515,
+     0.9732
+    ]
+   },
+   {
+    "ad": "Marul lolorosso",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "ucuz_ay": 12,
+    "pahali_ay": 9,
+    "genlik": 1.3672,
+    "aylar": [
+     0.8974,
+     1.0724,
+     1.0126,
+     1.0709,
+     0.8845,
+     0.8865,
+     0.9488,
+     1.1467,
+     1.2086,
+     1.1009,
+     0.955,
+     0.884
+    ]
+   },
+   {
+    "ad": "Nane",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "ucuz_ay": 7,
+    "pahali_ay": 2,
+    "genlik": 1.2673,
+    "aylar": [
+     1.0411,
+     1.1525,
+     1.1489,
+     0.9641,
+     1.0026,
+     0.9642,
+     0.9094,
+     0.9464,
+     0.9398,
+     0.914,
+     0.9797,
+     1.0749
+    ]
+   },
+   {
+    "ad": "Mantar",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 2,
+    "pahali_ay": 9,
+    "genlik": 1.2382,
+    "aylar": [
+     0.8969,
+     0.8922,
+     0.9734,
+     1.0122,
+     0.9925,
+     0.9931,
+     1.0408,
+     1.0321,
+     1.1046,
+     1.0723,
+     1.005,
+     1.0064
+    ]
+   },
+   {
+    "ad": "Muz ithal",
+    "birim": "KG",
+    "tur": "İTHAL",
+    "ucuz_ay": 1,
+    "pahali_ay": 9,
+    "genlik": 1.2095,
+    "aylar": [
+     0.9027,
+     0.969,
+     1.0069,
+     1.0228,
+     1.0091,
+     1.0338,
+     1.0505,
+     1.0081,
+     1.0918,
+     1.0236,
+     0.9434,
+     0.9531
+    ]
+   },
+   {
+    "ad": "Patates çalma",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "ucuz_ay": 11,
+    "pahali_ay": 5,
+    "genlik": 1.1987,
+    "aylar": [
+     0.9405,
+     1.0393,
+     0.9944,
+     1.066,
+     1.1062,
+     1.0274,
+     0.9956,
+     0.9909,
+     1.0052,
+     0.9412,
+     0.9229,
+     1.0168
+    ]
+   },
+   {
+    "ad": "Ananas",
+    "birim": "ADET",
+    "tur": "İTHAL",
+    "ucuz_ay": 6,
+    "pahali_ay": 4,
+    "genlik": 1.1702,
+    "aylar": [
+     0.9532,
+     1.0016,
+     1.0357,
+     1.0731,
+     1.039,
+     0.917,
+     0.9636,
+     0.9866,
+     1.0147,
+     1.0134,
+     1.0008,
+     1.011
+    ]
+   },
+   {
+    "ad": "Dereotu",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "ucuz_ay": 1,
+    "pahali_ay": 2,
+    "genlik": 1.1661,
+    "aylar": [
+     0.9247,
+     1.0782,
+     1.0398,
+     0.985,
+     0.989,
+     0.968,
+     0.9523,
+     1.0413,
+     1.0372,
+     1.0088,
+     0.9546,
+     1.0328
+    ]
+   },
+   {
+    "ad": "Roka",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "ucuz_ay": 1,
+    "pahali_ay": 2,
+    "genlik": 1.1334,
+    "aylar": [
+     0.942,
+     1.0677,
+     1.0117,
+     0.9891,
+     1.0116,
+     0.9892,
+     0.9762,
+     1.0159,
+     1.0088,
+     0.9812,
+     0.9572,
+     1.0567
+    ]
+   },
+   {
+    "ad": "Maydanoz",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "ucuz_ay": 1,
+    "pahali_ay": 2,
+    "genlik": 1.1182,
+    "aylar": [
+     0.9474,
+     1.0595,
+     1.0176,
+     0.9948,
+     1.0175,
+     0.995,
+     0.9819,
+     1.0218,
+     1.0147,
+     0.9869,
+     0.9627,
+     1.0049
+    ]
+   }
+  ]
+ },
+ "oynaklik": {
+  "makas_medyan": 0.8571428571428571,
+  "en_oynak": [
+   {
+    "ad": "Karpuz",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.4302,
+    "makas": 0.8889
+   },
+   {
+    "ad": "Deniz börülcesi",
+    "birim": "ADET",
+    "tur": "SEBZE",
+    "aylik_std": 0.3771,
+    "makas": 1.0
+   },
+   {
+    "ad": "Fasulye çalı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.3563,
+    "makas": 0.8571
+   },
+   {
+    "ad": "Brokoli",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.3316,
+    "makas": 0.8571
+   },
+   {
+    "ad": "Karnabahar",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.327,
+    "makas": 0.8235
+   },
+   {
+    "ad": "Biber sivri",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.3233,
+    "makas": 0.8571
+   },
+   {
+    "ad": "Fasulye ayşe",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.3135,
+    "makas": 0.8571
+   },
+   {
+    "ad": "Nar",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "aylik_std": 0.3135,
+    "makas": 0.8571
+   },
+   {
+    "ad": "Salatalık silor",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.3098,
+    "makas": 0.8235
+   },
+   {
+    "ad": "Biber kıl acı",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.3051,
+    "makas": 0.8571
+   }
+  ],
+  "en_sakin": [
+   {
+    "ad": "Muz ithal",
+    "birim": "KG",
+    "tur": "İTHAL",
+    "aylik_std": 0.0917,
+    "makas": 0.7273
+   },
+   {
+    "ad": "Elma Amasya",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "aylik_std": 0.0999,
+    "makas": 0.7805
+   },
+   {
+    "ad": "Armut Santa Maria",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "aylik_std": 0.1082,
+    "makas": 0.8193
+   },
+   {
+    "ad": "Maydanoz",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "aylik_std": 0.1178,
+    "makas": 0.6667
+   },
+   {
+    "ad": "Armut Deveci",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "aylik_std": 0.1212,
+    "makas": 0.8
+   },
+   {
+    "ad": "Hindistan cevizi",
+    "birim": "ADET",
+    "tur": "İTHAL",
+    "aylik_std": 0.1253,
+    "makas": 0.6667
+   },
+   {
+    "ad": "Ananas",
+    "birim": "ADET",
+    "tur": "İTHAL",
+    "aylik_std": 0.1274,
+    "makas": 0.6667
+   },
+   {
+    "ad": "Ayva",
+    "birim": "KG",
+    "tur": "MEYVE",
+    "aylik_std": 0.1276,
+    "makas": 0.8571
+   },
+   {
+    "ad": "Mantar",
+    "birim": "KG",
+    "tur": "SEBZE",
+    "aylik_std": 0.1321,
+    "makas": 0.7879
+   },
+   {
+    "ad": "Roka",
+    "birim": "BAĞ",
+    "tur": "SEBZE",
+    "aylik_std": 0.1325,
+    "makas": 0.6667
+   }
+  ],
+  "tur_medyan": {
+   "SEBZE": 0.24674332533177115,
+   "MEYVE": 0.16658586729505148,
+   "İTHAL": 0.1263377442012398
+  }
+ }
+}

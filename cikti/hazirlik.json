@@ -1,0 +1,53 @@
+{
+ "ham_satir": 178445,
+ "eksik_ya_da_sifir": 0,
+ "asgari_azamiden_buyuk": 16,
+ "tekrar": 2,
+ "temiz_satir": 178427,
+ "ortalama_ortadan_sapan": 0,
+ "urun": 227,
+ "yil": {
+  "2020": {
+   "satir": 26152,
+   "gun": 301,
+   "urun": 127
+  },
+  "2021": {
+   "satir": 26759,
+   "gun": 303,
+   "urun": 133
+  },
+  "2022": {
+   "satir": 30332,
+   "gun": 306,
+   "urun": 157
+  },
+  "2023": {
+   "satir": 32619,
+   "gun": 307,
+   "urun": 143
+  },
+  "2024": {
+   "satir": 33997,
+   "gun": 306,
+   "urun": 159
+  },
+  "2025": {
+   "satir": 28568,
+   "gun": 309,
+   "urun": 142
+  }
+ },
+ "tur": {
+  "SEBZE": 110516,
+  "MEYVE": 52662,
+  "İTHAL": 15249
+ },
+ "birim": {
+  "KG": 148202,
+  "ADET": 21468,
+  "BAĞ": 8757
+ },
+ "ilk": "2020-01-02",
+ "son": "2025-12-31"
+}
