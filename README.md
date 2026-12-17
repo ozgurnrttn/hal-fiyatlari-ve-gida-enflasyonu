@@ -3,6 +3,17 @@
 İzmir Büyükşehir Belediyesi'nin açık veri olarak yayımladığı sebze-meyve hal fiyatlarının (2020–2025) TÜFE ile karşılaştırması.
 Site sayfası: https://ozgurnurettinozturk.com/hal-fiyatlari-ve-gida-enflasyonu
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Sebze ve meyve fiyatları enflasyonun en gürültülü kalemi. Hal fiyatları genel enflasyondan ne kadar farklı seyretti ve aylık dalgalanmanın ne kadarı mevsimden geliyor? |
+| **Yaklaşım** | İzmir Büyükşehir Belediyesi'nin açık hal verisinden 2020–2025 arası 178.445 fiyat satırını tek tabloya indirdim, 86 ürünlük bir hal sepeti kurdum ve TÜFE ile karşılaştırdım; ürünleri enflasyondan arındırıp mevsim etkisini ayrıca ölçtüm. |
+| **Bulgu** | Hal sepeti altı yılda 11,8 kat, TÜFE 6,8 kat arttı; farkın büyük kısmı 2022'de açıldı. Ürünlerin 82'si enflasyondan arındırınca da pahalandı. Aynı ürün yılın iki ayı arasında iki buçuk kat fiyat değiştirebiliyor. |
+| **Önerilen aksiyon** | Aylık gıda enflasyonu yorumlanırken mevsim etkisini ayırmak ve aynı ayı geçen yılla karşılaştırmak; tek bir ayın sıçramasından sonuç çıkarmamak. |
+<!-- /ozet -->
+
 ## Rapor ne yapıyor?
 
 - 2020–2024 yıllık CSV'leri ve 2025 günlük bülten dosyasını tek tabloya indirir (178.445 fiyat satırı, 1.832 işlem günü).
